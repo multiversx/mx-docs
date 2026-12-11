@@ -1,3 +1,7 @@
+---
+description: "Guidance on adding new VMs to SpaceVM for Sovereign Chains."
+---
+
 # Other-VM
 
 :::note

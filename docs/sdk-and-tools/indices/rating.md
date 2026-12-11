@@ -1,6 +1,7 @@
 ---
 id: es-index-rating
 title: rating
+description: "Elasticsearch rating index: validator rating snapshots and component scores per epoch/shard."
 ---
 
 [comment]: # (mx-abstract)

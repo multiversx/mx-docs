@@ -1,6 +1,7 @@
 ---
 id: react-development
 title: React Development
+description: "Team React code style and practices: branching, imports/exports, conditionals, function args and validation patterns."
 ---
 
 [comment]: # (mx-abstract)

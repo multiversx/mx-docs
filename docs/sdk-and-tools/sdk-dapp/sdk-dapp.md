@@ -1,6 +1,7 @@
 ---
 id: sdk-dapp
 title: sdk-dapp
+description: "React SDK for MultiversX: components, hooks and providers to build dApps quickly and safely."
 ---
 
 Library used to build React dApps on MultiversX Network.

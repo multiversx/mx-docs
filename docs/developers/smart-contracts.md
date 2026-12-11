@@ -1,6 +1,7 @@
 ---
 id: smart-contracts
 title: MultiversX Smart Contracts
+description: "Smart contracts on MultiversX: Rust framework, testing, deployment and developer workflow."
 ---
 
 [comment]: # (mx-abstract)

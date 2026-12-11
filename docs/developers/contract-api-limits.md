@@ -1,6 +1,7 @@
 ---
 id: contract-api-limits
 title: MultiversX Smart Contracts API limits
+description: "Protocol limits on smart‑contract blockchain data calls: per‑transaction caps on transfers, trie reads and built‑in calls (Polaris)."
 ---
 
 [comment]: # (mx-abstract)

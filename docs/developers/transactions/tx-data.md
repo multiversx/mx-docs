@@ -1,6 +1,7 @@
 ---
 id: tx-data
 title: Payload (data)
+description: "Data payload format: function names, argument encoding and examples for SC calls and built‑ins."
 ---
 
 [comment]: # (mx-abstract)

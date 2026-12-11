@@ -1,6 +1,7 @@
 ---
 id: gateway-overview
 title: Gateway overview
+description: "Gateway REST API: endpoints, routing through proxy and interaction patterns for dApps and services."
 ---
 
 [comment]: # (mx-abstract)
@@ -26,6 +27,21 @@ Proxy/Gateway endpoints are referred as `https://gateway.multiversx.com/....`, w
 ## **Authentication**
 
 Currently, authentication is not needed to access the API.
+
+[comment]: # (mx-context-auto)
+
+## **Rate Limits**
+
+The public Gateway endpoints use a rate-limiting mechanism to ensure infrastructure stability and fair resource distribution. The limitations are as follows:
+
+* **gateway.multiversx.com (_Mainnet_):** Maximum of **50 requests / IP / second**.
+* **devnet-gateway.multiversx.com (_Devnet_):** Maximum of **50 requests / IP / second**.
+
+[comment]: # (mx-context-auto)
+
+## **Benchmarks**
+
+Live latency benchmarks across public MultiversX REST API endpoints can be checked on [OpenChainBench](https://openchainbench.com/benchmarks/multiversx-rpc) — p50/p90/p99 measured every 60 seconds from US-East, EU-West and Singapore.
 
 [comment]: # (mx-context-auto)
 

@@ -1,3 +1,7 @@
+---
+description: "Sovereign‑side bridge contract for multi‑token deposits and optional cross‑chain smart‑contract execution back to MultiversX."
+---
+
 # Sov-ESDT-Safe
 ![From Sovereign](../../static/sovereign/from-sovereign.png)
 

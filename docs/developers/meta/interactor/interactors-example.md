@@ -1,6 +1,7 @@
 ---
 id: interactors-example
 title: Interactors Example
+description: "Interactor example: scaffold a project, configure endpoints, and run calls against a contract."
 ---
 
 [comment]: # (mx-abstract)

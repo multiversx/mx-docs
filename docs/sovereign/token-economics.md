@@ -1,3 +1,7 @@
+---
+description: "Design principles for Sovereign token economies: issuance, utility, incentives and governance."
+---
+
 # Token Economics
 
 ## Introduction

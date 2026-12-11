@@ -1,6 +1,7 @@
 ---
 id: guardians
 title: Guardians
+description: "Guardians: 2FA/guardian flows in MultiversX dApps — concepts, processes and integration notes."
 ---
 
 [comment]: # (mx-abstract)

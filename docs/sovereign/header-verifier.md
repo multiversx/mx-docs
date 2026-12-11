@@ -1,3 +1,7 @@
+---
+description: "Smart contract that verifies validator signatures and manages operation hashes for cross‑chain transfers."
+---
+
 # Header-Verifier
 
 As mentioned in the [Introduction](cross-chain-execution.md) the `Header-Verifier` smart contract is responsible to verify signatures, store the *BLS Keys* of the validators and register incoming *Operations*.

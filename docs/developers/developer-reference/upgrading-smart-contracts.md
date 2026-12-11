@@ -1,6 +1,7 @@
 ---
 id: upgrading-smart-contracts
 title: Upgrading smart contracts
+description: "How to upgrade contracts: new upgrade function (v1.6 Sirius), mxpy commands, storage handling and migration tips."
 ---
 
 [comment]: # (mx-abstract)

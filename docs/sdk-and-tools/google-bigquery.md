@@ -1,6 +1,7 @@
 ---
 id: google-bigquery
 title: Google BigQuery
+description: "Google BigQuery: access and analyze MultiversX blockchain datasets with SQL."
 ---
 
 [comment]: # "mx-abstract"

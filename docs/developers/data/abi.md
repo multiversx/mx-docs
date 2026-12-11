@@ -1,6 +1,7 @@
 ---
 id: abi
 title: ABI
+description: "ABIs describe smart contract endpoints: JSON format for inputs, outputs, mutability and metadata used by tools."
 ---
 
 [comment]: # (mx-abstract)

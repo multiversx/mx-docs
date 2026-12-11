@@ -3,13 +3,14 @@ id: sdk-js-cookbook-v14
 title: Cookbook (v14)
 pagination_prev: sdk-and-tools/sdk-js/sdk-js
 pagination_next: null
+description: "sdk‑js Cookbook (v14): common tasks, entrypoints, API/proxy usage and migration notes."
 ---
 
 [comment]: # (mx-abstract)
 
 ## Overview
 
-This guide walks you through handling common tasks using the MultiversX Javascript SDK (v14, latest stable version).
+This guide walks you through handling common tasks using the MultiversX Javascript SDK (v14, old stable version).
 
 :::important	
 This cookbook makes use of `sdk-js v14`. In order to migrate from `sdk-js v13.x` to `sdk-js v14`, please also follow [the migration guide](https://github.com/multiversx/mx-sdk-js-core/issues/576).	
@@ -3208,11 +3209,11 @@ We are going to assume we have an account at this point. If you don't, feel free
 {
     const secretKeyHex = "413f42575f7f26fad3317a778771212fdb80245850981e48b58a4f25e344e8f9";
     const secretKey = UserSecretKey.fromString(secretKeyHex);
-    const publickKey = secretKey.generatePublicKey();
+    const publicKey = secretKey.generatePublicKey();
 
     const transaction = new Transaction({
         nonce: 90n,
-        sender: publickKey.toAddress(),
+        sender: publicKey.toAddress(),
         receiver: Address.newFromBech32("erd1spyavw0956vq68xj8y4tenjpq2wd5a9p2c6j8gsz7ztyrnpxrruqzu66jx"),
         value: 1000000000000000000n,
         gasLimit: 50000n,

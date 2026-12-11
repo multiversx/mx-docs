@@ -1,6 +1,7 @@
 ---
 id: staking-contract
 title: Staking smart contract
+description: "Tutorial: Staking smart contract"
 ---
 
 [comment]: # (mx-abstract)
@@ -20,8 +21,8 @@ If you find anything not answered here, feel free to ask further questions on th
 :::important
 Before starting this tutorial, make sure you have the following:
 
-- `stable` **Rust** version `≥ 1.83.0` (install via [rustup](/docs/sdk-and-tools/troubleshooting/rust-setup.md#installing-rust-and-sc-meta))
-- `sc-meta` (install [multiversx-sc-meta](/docs/sdk-and-tools/troubleshooting/rust-setup.md#installing-rust-and-sc-meta))
+- `stable` **Rust** version `≥ 1.85.0` (install via [rustup](/docs/developers/toolchain-setup.md#installing-rust-and-sc-meta))
+- `sc-meta` (install [multiversx-sc-meta](/docs/developers/meta/sc-meta-cli.md))
 
 :::
 
@@ -309,7 +310,7 @@ There are many ways of getting EGLD on Devnet:
 
 - Through the Devnet wallet;
 - Using an external faucet;
-- From the [MultiversX Builders Discord Server faucet](https://discord.gg/multiversxbuilders);
+- From the [MultiversX Builders Discord Server faucet](https://discord.gg/zsyZCtJ73Y);
 - By asking a team member on [Telegram](https://t.me/MultiversXDevelopers).
 
 [comment]: # (mx-context-auto)

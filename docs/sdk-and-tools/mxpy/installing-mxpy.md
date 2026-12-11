@@ -1,6 +1,7 @@
 ---
 id: installing-mxpy
 title: Installing mxpy
+description: "Install mxpy via pipx; verify version and set up environment."
 ---
 
 [comment]: # (mx-abstract)

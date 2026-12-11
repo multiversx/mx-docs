@@ -1,6 +1,7 @@
 ---
 id: accounts-management
 title: Accounts Management
+description: "Managing Wallets and Addresses"
 ---
 
 [comment]: # (mx-abstract)

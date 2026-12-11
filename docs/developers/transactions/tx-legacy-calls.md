@@ -1,8 +1,8 @@
 ---
 id: tx-legacy-calls
 title: Legacy SC calls
+description: "Deprecated legacy contract call syntax retained for backward compatibility; prefer the unified transaction API."
 ---
-
 
 [comment]: # (mx-abstract)
 
@@ -151,7 +151,7 @@ mod callee_proxy {
 
     #[multiversx_sc::proxy]
     pub trait CalleeContract {
-        #[payable("*")]
+    	#[payable]
 		#[endpoint(myPayableEndpoint)]
 		fn my_payable_endpoint(&self, arg: BigUint) -> BigUint;
     }
@@ -224,7 +224,7 @@ Now that we specified the recipient address, the function and the arguments, it 
 Let's assume we want to call a `#[payable]` endpoint, with this definition:
 
 ```rust
-#[payable("*")]
+#[payable]
 #[endpoint(myPayableEndpoint)]
 fn my_payable_endpoint(&self, arg: BigUint) -> BigUint {
 	let payment = self.call_value().any_payment();
@@ -817,4 +817,3 @@ Note the `.contract(...)` method call.
 Just like deploy, upgrade also comes in two flavors:
 - `.upgrade_contract(code, code_metadata)` - upgrades the target contract to the new code and sets the new code metadata.
 - `.upgrade_from_source(source_address, code_metadata)` - updates the target contract with the same code as the code of the contract at `source_address`.
-

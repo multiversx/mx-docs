@@ -7,6 +7,9 @@
 # Generated files
 .docusaurus
 .cache-loader
+/src/data/
+/static/llms.txt
+/static/llms-full.txt
 
 # Misc
 .DS_Store
@@ -42,3 +45,6 @@ tags
 Cargo.lock
 
 .idea
+
+# Generated per-page Markdown files for LLM consumption (generate-md-urls.js)
+static/**/*.md

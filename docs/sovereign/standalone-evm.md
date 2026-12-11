@@ -1,3 +1,7 @@
+---
+description: "Integrating a standalone EVM into MultiversX: interfaces, state handling, gas metering and token wrappers."
+---
+
 # Standalone EVM
 
 ## EVM as example

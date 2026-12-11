@@ -1,7 +1,9 @@
 ---
 id: constants
 title: Constants
+description: "Protocol constants and defaults referenced throughout MultiversX docs: timings, sizes and network parameters."
 ---
+
 [comment]: # (mx-abstract)
 MultiversX uses some constants, which are specific to each chain (Mainnet, Testnet or Devnet). The updated values can be found at these sources:
 

@@ -1,3 +1,7 @@
+---
+description: "Create a decentralized Sovereign network with multiple validators: repositories, configuration and genesis setup."
+---
+
 # Distributed Setup
 
 ## Create distributed Sovereign Chain configuration

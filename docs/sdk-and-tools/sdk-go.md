@@ -1,6 +1,7 @@
 ---
 id: sdk-go
 title: Go SDK
+description: "Go SDK: libraries and utilities for interacting with MultiversX (transactions, accounts, network access)."
 ---
 
 [comment]: # (mx-abstract)

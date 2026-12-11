@@ -1,6 +1,7 @@
 ---
 id: sdk-nestjs
 title: NestJS SDK
+description: "NestJS SDK: utilities and modules for building MultiversX‑powered backend services."
 ---
 
 MultiversX NestJS Microservice Utilities

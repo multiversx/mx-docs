@@ -1,6 +1,7 @@
 ---
 id: erdkotlin
 title: Kotlin SDK
+description: "Kotlin SDK: libraries and helpers for MultiversX integration; repository and documentation links."
 ---
 
 [comment]: # (mx-abstract)

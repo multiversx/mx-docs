@@ -1,3 +1,7 @@
+---
+description: "Testing and validation guidelines for Sovereign Chains: scope and approach."
+---
+
 # Testing and Validation
 
 :::note

@@ -1,6 +1,7 @@
 ---
 id: sc-blackbox-example
 title: Blackbox example
+description: "Step‑by‑step blackbox test for an adder contract: deploy, query, assertions and trace generation."
 ---
 
 [comment]: # (mx-context-auto)

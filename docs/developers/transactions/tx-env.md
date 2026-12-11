@@ -1,6 +1,7 @@
 ---
 id: tx-env
 title: Environments
+description: "Transaction environments: contract, integration, parametric tests and interactors, with execution context details."
 ---
 
 [comment]: # (mx-abstract)

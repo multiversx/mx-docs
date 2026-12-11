@@ -1,7 +1,9 @@
 ---
 id: sc-to-sc-calls
 title: SC to SC Calls
+description: "Patterns for smart contract‑to‑smart contract calls: synchronous vs asynchronous flows and safety tips."
 ---
+
 [comment]: # (mx-abstract)
 
 This guide provides an overview of the different types of smart contract calls that originate from other smart contract calls.

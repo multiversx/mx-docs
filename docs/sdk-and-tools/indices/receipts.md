@@ -1,6 +1,7 @@
 ---
 id: es-index-receipts
 title: receipts
+description: "Elasticsearch receipts index: execution receipts for transactions/SC results, fees, gas usage and outcomes."
 ---
 
 [comment]: # (mx-abstract)

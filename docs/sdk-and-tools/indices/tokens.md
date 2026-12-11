@@ -1,6 +1,7 @@
 ---
 id: es-index-tokens
 title: tokens
+description: "Elasticsearch tokens index: ESDT/NFT collections and tokens—ticker, token ID, issuer, type and status."
 ---
 
 [comment]: # (mx-abstract)

@@ -1,6 +1,7 @@
 ---
 id: querying-the-blockchain
 title: Querying the Blockchain
+description: "How to query the network: transactions and statuses, hyperblocks, and finality via the gateway API."
 ---
 
 [comment]: # (mx-abstract)

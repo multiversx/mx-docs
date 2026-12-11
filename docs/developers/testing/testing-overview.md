@@ -1,6 +1,7 @@
 ---
 id: testing-overview
 title: Testing Overview
+description: "Testing contracts: unit, black‑box and white‑box approaches, supported backends and when to use each."
 ---
 
 [comment]: # (mx-abstract)

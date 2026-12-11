@@ -1,6 +1,7 @@
 ---
 id: es-index-tags
 title: tags
+description: "Elasticsearch tags index: categorization labels used by explorer/API to group and filter entities."
 ---
 
 [comment]: # (mx-abstract)

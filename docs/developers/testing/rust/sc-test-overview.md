@@ -1,6 +1,7 @@
 ---
 id: sc-test-overview
 title: Overview
+description: "Overview of writing Rust tests: ScenarioWorld facade, registering contracts and common state helper functions."
 ---
 
 [comment]: # "mx-abstract"

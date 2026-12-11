@@ -1,6 +1,7 @@
 ---
 id: es-index-wrong-mapping
 title: How to fix Elasticsearch mapping errors
+description: "Fix Elasticsearch mapping errors: common causes and steps to correct wrong mappings for MultiversX indices."
 ---
 
 Starting with the February 2023 mainnet upgrade new constrains for Elasticsearch indices were added. Therefore, one can notice 

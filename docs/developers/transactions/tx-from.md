@@ -1,6 +1,7 @@
 ---
 id: tx-from
 title: Sender
+description: "Transaction sender field: account requirements, nonce handling and permissions when originating calls."
 ---
 
 [comment]: # (mx-abstract)

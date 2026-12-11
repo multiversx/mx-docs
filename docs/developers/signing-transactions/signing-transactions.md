@@ -1,7 +1,9 @@
 ---
 id: signing-transactions
 title: Signing Transactions
+description: "Ways to sign MultiversX transactions: wallets, CLI and programmatic approaches, with pros and cons."
 ---
+
 [comment]: # (mx-abstract)
 
 By reading this page you will find out how to serialize and sign the Transaction payload.

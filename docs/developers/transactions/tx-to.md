@@ -1,6 +1,7 @@
 ---
 id: tx-to
 title: Receiver
+description: "Transaction receiver field: addressing accounts vs contracts, expected formats and routing rules."
 ---
 
 [comment]: # "mx-abstract"
