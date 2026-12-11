@@ -18,13 +18,15 @@ The following documentation is for `sdk-dapp v5.0.0` and above.
 
 It is built for applications that use any of the following technologies:
 
-- React (example: [React Template Dapp](https://github.com/multiversx/mx-template-dapp))
-- React JS (example: [React JS Template Dapp](https://github.com/multiversx/mx-template-dapp-reactjs))
-- Angular (example: [Angular Template Dapp](https://github.com/multiversx/mx-template-dapp-angular))
-- Vue (example: [Vue Template Dapp](https://github.com/multiversx/mx-template-dapp-vue))
-- Any other JavaScript framework (e.g. Solid.js etc.) (example: [Solid.js Dapp](https://github.com/multiversx/mx-solidjs-template-dapp))
-- React Native (example: [React Native Dapp](https://github.com/multiversx/mx-template-dapp-react-native))
-- Next.js (example: [Next.js Dapp](https://github.com/multiversx/mx-template-dapp-nextjs))
+| Template | Stack | Repository |
+| --- | --- | --- |
+| React (TypeScript) | React 18 · TypeScript · Vite | [mx-template-dapp](https://github.com/multiversx/mx-template-dapp) |
+| React (JavaScript) | React 19 · JSX · Vite | [mx-template-dapp-reactjs](https://github.com/multiversx/mx-template-dapp-reactjs) |
+| Next.js | Next.js 16 (App Router) · TypeScript | [mx-template-dapp-nextjs](https://github.com/multiversx/mx-template-dapp-nextjs) |
+| SolidJS | SolidJS · TypeScript · Vite | [mx-template-dapp-solidjs](https://github.com/multiversx/mx-template-dapp-solidjs) |
+| Vue | Vue 3 · TypeScript · Vite | [mx-template-dapp-vue](https://github.com/multiversx/mx-template-dapp-vue) |
+| Angular | Angular 20 · TypeScript | [mx-template-dapp-angular](https://github.com/multiversx/mx-template-dapp-angular) |
+| React Native | React Native | [mx-template-dapp-react-native](https://github.com/multiversx/mx-template-dapp-react-native) |
 
 [comment]: # (mx-context-auto)
 

@@ -13,7 +13,7 @@ Note that for most purposes, **we recommend using [sdk-dapp](https://github.com/
 
 ## dApp Templates
 
-The same template dApp is implemented across several frameworks. If another stack suits your project better, start from one of these instead:
+It's recommended to start from one of the examples found here:
 
 | Template | Stack | Repository |
 | --- | --- | --- |
