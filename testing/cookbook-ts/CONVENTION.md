@@ -120,8 +120,13 @@ installs and builds all 61 project recipes in one of five isolated npm
 dependency environments. Recipes only share an environment when their exact
 dependencies, dev dependencies, and overrides match. Each environment gets an
 ephemeral lockfile and passes the same high/critical advisory gate before its
-projects build. The GitHub workflow runs the same script on Node 20.19.0 on
+projects build. The GitHub workflow runs the same script on Node 24 on
 push / PR.
+
+Recipes that depend on sdk-dapp, Next, or Vite must carry exactly the
+`overrides` block defined as `requiredSecurityOverrides` in
+`verify-projects.mjs` (patched postcss, brace-expansion, nanoid, and the `ws`
+used by sdk-dapp's socket.io client). Keep it identical across pages.
 
 The isolated installs use `--ignore-scripts` because pull-request dependencies
 are untrusted CI input. This deliberately avoids package lifecycle hooks, so the
@@ -194,6 +199,8 @@ To convert one runnable recipe project into a compliant Docusaurus page:
    entrypoint, helpers, and text assets. Put boilerplate in a collapsed
    `<details>` disclosure so the main recipe stays skimmable. Give command
    blocks the `bash` language and expected-output blocks the `text` language.
+   If the recipe uses sdk-dapp, Next, or Vite, copy the required `overrides`
+   block (see "Running the check") into its `package.json`.
 5. Scrub any internal-only references from comments and prose (these are public
    docs). Fix cross-links to real pages (or drop them); `onBrokenLinks` is `log`,
    so broken links will not fail the build but should still be avoided.

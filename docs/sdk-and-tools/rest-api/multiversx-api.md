@@ -53,8 +53,6 @@ Devnet: [https://multiversx-devnet.gateway.tatum.io](https://multiversx-devnet.g
 
 These URLs work without an API key at 5 requests per minute, for development and testing. An API key raises the limit, see [Tatum for MultiversX](https://tatum.io/chain/multiversx). The free endpoints for each network are also listed on [freerpc.com/multiversx](https://freerpc.com/multiversx).
 
-[comment]: # (mx-context-auto)
-
 **NOWNodes**
 
 NOWNodes provides API-key based access to MultiversX Gateway API for querying accounts, blocks, transactions, tokens, smart-contract state, and submitting transactions.
@@ -62,6 +60,14 @@ NOWNodes provides API-key based access to MultiversX Gateway API for querying ac
 Gateway API: [https://egld.nownodes.io](https://egld.nownodes.io).
 
 More details on how to get access can be found in the [NOWNodes MultiversX documentation](https://docs.nownodes.io/egld/).
+
+**node101**
+
+Managed dedicated MultiversX nodes with REST API and gRPC access, distributed infrastructure, 101 Dashboard monitoring, 24/7 technical support, and incident reports. Archive access, testnet endpoints, and dedicated deployments in Türkiye, Europe, and the United States are available on request. Access requires a paid plan; no free public endpoint or free tier is offered.
+
+[Explore node101 MultiversX plans and request an endpoint](https://node101.io/en/rpc/multiversx)
+
+[comment]: # (mx-context-auto)
 
 ## Dependencies
 

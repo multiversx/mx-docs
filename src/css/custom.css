@@ -4,6 +4,86 @@
  * work well for content-centric websites.
  */
 
+/* -------------------- Start Tailwind setup -------------------- */
+
+/*
+  Tailwind v4 is used without preflight (Infima provides the base styles).
+  Only the theme variables are imported here (layered); utilities are emitted
+  unlayered further below, so they keep overriding Infima like in v3.
+*/
+@import "tailwindcss/theme.css" layer(theme);
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/*
+  Palettes in use are pinned to their Tailwind v3 hex values: the v4 defaults
+  (oklch) would shift the site's colors. `static` always emits the variables,
+  since they are also read through var() in the Infima overrides below.
+*/
+@theme static {
+  --font-sans:
+    "Roobert", system-ui, ui-sans-serif, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+  --color-neutral-50: #fafafa;
+  --color-neutral-100: #f5f5f5;
+  --color-neutral-200: #e5e5e5;
+  --color-neutral-300: #d4d4d4;
+  --color-neutral-400: #a3a3a3;
+  --color-neutral-500: #737373;
+  --color-neutral-600: #525252;
+  --color-neutral-700: #404040;
+  --color-neutral-800: #262626;
+  --color-neutral-850: #212121;
+  --color-neutral-900: #171717;
+  --color-neutral-925: #0e0e0e;
+  --color-neutral-950: #0a0a0a;
+  --color-neutral-1000: #080808;
+
+  --color-teal-50: #f0fdfa;
+  --color-teal-100: #ccfbf1;
+  --color-teal-200: #99f6e4;
+  --color-teal-300: #5eead4;
+  --color-teal-400: #23f7dd;
+  --color-teal-500: #14b8a6;
+  --color-teal-600: #0d9488;
+  --color-teal-700: #0f766e;
+  --color-teal-800: #115e59;
+  --color-teal-900: #134e4a;
+  --color-teal-950: #042f2e;
+
+  --color-gray-50: #f9fafb;
+  --color-gray-100: #f3f4f6;
+  --color-gray-200: #e5e7eb;
+  --color-gray-300: #d1d5db;
+  --color-gray-400: #9ca3af;
+  --color-gray-500: #6b7280;
+  --color-gray-600: #4b5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1f2937;
+  --color-gray-900: #111827;
+  --color-gray-950: #030712;
+
+  --color-green-50: #f0fdf4;
+  --color-green-100: #dcfce7;
+  --color-green-200: #bbf7d0;
+  --color-green-300: #86efac;
+  --color-green-400: #4ade80;
+  --color-green-500: #22c55e;
+  --color-green-600: #16a34a;
+  --color-green-700: #15803d;
+  --color-green-800: #166534;
+  --color-green-900: #14532d;
+  --color-green-950: #052e16;
+}
+
+/* Inlined so `*-primary` utilities follow Infima's primary color per element. */
+@theme inline {
+  --color-primary: var(--ifm-color-primary);
+}
+
+/* --------------------- End Tailwind setup --------------------- */
+
 /* -------------------- Start Fonts -------------------- */
 
 @font-face {
@@ -43,7 +123,7 @@
 
 /* You can override the default Infima variables here. */
 :root {
-  --ifm-background-color: theme(colors.neutral.100);
+  --ifm-background-color: var(--color-neutral-100);
   --ifm-color-primary: #098ea0;
   --ifm-color-primary-dark: #006553;
   --ifm-color-primary-darker: #004b3c;
@@ -53,7 +133,7 @@
   --ifm-color-primary-lightest: #23f7dd;
   --ifm-code-font-size: 95%;
 
-  --ifm-heading-font-family: theme(fontFamily.sans);
+  --ifm-heading-font-family: var(--font-sans);
 
   --ifm-h1-font-size: 2rem;
   --ifm-h2-font-size: 1.5rem;
@@ -64,8 +144,8 @@
 
   --ifm-heading-font-weight: 600;
   --ifm-footer-padding-vertical: 1.25rem;
-  --ifm-navbar-link-color: theme(colors.neutral.850);
-  --ifm-navbar-link-hover-color: theme(colors.primary.DEFAULT);
+  --ifm-navbar-link-color: var(--color-neutral-850);
+  --ifm-navbar-link-hover-color: var(--ifm-color-primary);
   --ifm-navbar-item-padding-horizontal: 0.5rem;
 
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
@@ -75,25 +155,25 @@
 html[data-theme="dark"] {
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 
-  --ifm-background-color: theme(colors.neutral.900);
-  --ifm-color-primary: theme(colors.teal.400);
-  --ifm-color-primary-dark: theme(colors.teal.500);
-  --ifm-color-primary-darker: theme(colors.teal.600);
-  --ifm-color-primary-darkest: theme(colors.teal.800);
-  --ifm-color-primary-light: theme(colors.teal.300);
-  --ifm-color-primary-lighter: theme(colors.teal.200);
-  --ifm-color-primary-lightest: theme(colors.teal.100);
+  --ifm-background-color: var(--color-neutral-900);
+  --ifm-color-primary: var(--color-teal-400);
+  --ifm-color-primary-dark: var(--color-teal-500);
+  --ifm-color-primary-darker: var(--color-teal-600);
+  --ifm-color-primary-darkest: var(--color-teal-800);
+  --ifm-color-primary-light: var(--color-teal-300);
+  --ifm-color-primary-lighter: var(--color-teal-200);
+  --ifm-color-primary-lightest: var(--color-teal-100);
 
   --ifm-footer-background-color: var(--ifm-background-color);
-  --ifm-navbar-link-color: theme(colors.neutral.400);
-  --ifm-navbar-link-hover-color: theme(colors.neutral.100);
+  --ifm-navbar-link-color: var(--color-neutral-400);
+  --ifm-navbar-link-hover-color: var(--color-neutral-100);
 }
 
 /* -------------------- Start Tailwind -------------------- */
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+/* Same sources as the v3 `content` setting: no automatic source detection. */
+@tailwind utilities source(none);
+@source "../**/*.{jsx,tsx,html}";
 
 /* ---------------------- End Tailwind -------------------- */
 
@@ -165,12 +245,12 @@ html.docs-wrapper {
 
 .navbar {
   background-color: rgba(245, 245, 245, var(--navbar-transparency, 0.75));
-  font-family: theme(fontFamily.sans);
-  /* border-bottom: 1px solid theme(colors.neutral.200); */
+  font-family: var(--font-sans);
+  /* border-bottom: 1px solid var(--color-neutral-200); */
 }
 [data-theme="dark"] .navbar {
   background-color: rgba(23, 23, 23, var(--navbar-transparency, 0.75));
-  /* border-bottom: 1px solid theme(colors.neutral.850); */
+  /* border-bottom: 1px solid var(--color-neutral-850); */
 }
 .navbar:not(.navbar-sidebar--show) {
   backdrop-filter: blur(var(--navbar-blur, 0.375rem));
@@ -212,11 +292,11 @@ div[class*="colorModeToggle"] {
 }
 div[class*="colorModeToggle"] .clean-btn {
   order: 4;
-  --ifm-color-emphasis-200: theme(colors.neutral.300);
+  --ifm-color-emphasis-200: var(--color-neutral-300);
   padding: 0.375rem;
 }
 [data-theme="dark"] div[class*="colorModeToggle"] .clean-btn {
-  --ifm-color-emphasis-200: theme(colors.neutral.700);
+  --ifm-color-emphasis-200: var(--color-neutral-700);
 }
 
 .navbar__items--right .dropdown.dropdown--right,
@@ -227,22 +307,22 @@ div[class*="colorModeToggle"] .clean-btn {
   gap: 0.625rem;
   border-radius: 0.375rem;
   backdrop-filter: blur(16px);
-  background-color: theme(colors.neutral.200);
+  background-color: var(--color-neutral-200);
 }
 
 .navbar__items--right .dropdown.dropdown--right:hover,
 div[class*="colorModeToggle"] .clean-btn:hover {
-  background-color: theme(colors.neutral.300);
+  background-color: var(--color-neutral-300);
 }
 
 [data-theme="dark"] .navbar__items--right .dropdown.dropdown--right,
 [data-theme="dark"] div[class*="colorModeToggle"] .clean-btn {
-  background-color: theme(colors.neutral.850);
+  background-color: var(--color-neutral-850);
 }
 
 [data-theme="dark"] .navbar__items--right .dropdown.dropdown--right:hover,
 [data-theme="dark"] div[class*="colorModeToggle"] .clean-btn:hover {
-  background-color: theme(colors.neutral.700);
+  background-color: var(--color-neutral-700);
 }
 
 @media only screen and (max-width: 998px) {
@@ -391,12 +471,12 @@ div[class*="colorModeToggle"] .clean-btn:hover {
 /* ------------------- Start Docsearch ------------------- */
 
 .DocSearch {
-  --docsearch-primary-color: theme(colors.primary.DEFAULT);
-  --docsearch-text-color: theme(colors.neutral.800);
+  --docsearch-primary-color: var(--ifm-color-primary);
+  --docsearch-text-color: var(--color-neutral-800);
   --docsearch-spacing: 12px;
   --docsearch-icon-stroke-width: 1.4;
   --docsearch-highlight-color: var(--docsearch-primary-color);
-  --docsearch-muted-color: theme(colors.neutral.800);
+  --docsearch-muted-color: var(--color-neutral-800);
   --docsearch-container-background: rgba(101, 108, 133, 0.8);
   --docsearch-logo-color: #5468ff;
   --docsearch-modal-width: 560px;
@@ -405,7 +485,7 @@ div[class*="colorModeToggle"] .clean-btn:hover {
   --docsearch-modal-shadow: 0 0.625rem 9px 0 rgba(0, 0, 0, 0.06),
     00.25rem0.25rem 0 rgba(0, 0, 0, 0.08);
   --docsearch-searchbox-height: 56px;
-  --docsearch-searchbox-background: theme(colors.neutral.200);
+  --docsearch-searchbox-background: var(--color-neutral-200);
   --docsearch-searchbox-focus-background: #fff;
   --docsearch-searchbox-shadow: inset 0 0 0 1px var(--docsearch-primary-color);
   --docsearch-hit-height: 56px;
@@ -417,22 +497,22 @@ div[class*="colorModeToggle"] .clean-btn:hover {
   --docsearch-key-shadow: none;
   --docsearch-key-pressed-shadow: none;
   --docsearch-footer-height: 44px;
-  --docsearch-footer-background: theme(colors.neutral.200);
+  --docsearch-footer-background: var(--color-neutral-200);
   --docsearch-footer-shadow: none;
 }
 html[data-theme="dark"] .DocSearch {
   --docsearch-hit-active-color: var(--ifm-background-color);
   --docsearch-text-color: #fff;
   --docsearch-container-background: rgba(9, 10, 17, 0.8);
-  --docsearch-modal-background: theme(colors.neutral.900);
+  --docsearch-modal-background: var(--color-neutral-900);
   --docsearch-modal-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1),
     0 1px 2px -1px rgba(0, 0, 0, 0.1);
-  --docsearch-searchbox-background: theme(colors.neutral.850);
-  --docsearch-searchbox-focus-background: theme(colors.neutral.700);
+  --docsearch-searchbox-background: var(--color-neutral-850);
+  --docsearch-searchbox-focus-background: var(--color-neutral-700);
   --docsearch-hit-color: #bec3c9;
   --docsearch-hit-shadow: none;
   --docsearch-hit-background: #090a11;
-  --docsearch-footer-background: theme(colors.neutral.800);
+  --docsearch-footer-background: var(--color-neutral-800);
   --docsearch-footer-shadow: none;
   --docsearch-logo-color: #fff;
   --docsearch-muted-color: #fff;
@@ -459,7 +539,7 @@ html[data-theme="dark"] .DocSearch {
   opacity: 0.8;
 }
 .navbar .DocSearch-Button-Placeholder {
-  font-family: theme(fontFamily.sans);
+  font-family: var(--font-sans);
   font-size: 0.875rem;
   font-weight: 500;
   line-height: 1rem;
@@ -476,6 +556,48 @@ html[data-theme="dark"] .DocSearch {
   box-shadow: none;
   padding-bottom: 0;
   font-weight: 600;
+}
+
+/*
+  DocSearch v4 compatibility: v4 renamed the button/key variables and resets
+  the button with `all: unset` (dropping Infima's border-box sizing). Map the
+  new variables onto the ones above and restore the v3 button/key geometry.
+*/
+.DocSearch {
+  --docsearch-search-button-background: var(--docsearch-searchbox-background);
+  --docsearch-key-background: var(--docsearch-key-gradient);
+}
+.navbar .DocSearch-Button {
+  box-sizing: border-box;
+  border: 0;
+  color: var(--docsearch-muted-color);
+  font-weight: 500;
+}
+.navbar .DocSearch-Button .DocSearch-Search-Icon {
+  color: var(--docsearch-text-color);
+}
+.navbar .DocSearch-Button-Placeholder {
+  padding: 0 12px 0 6px;
+}
+.navbar .DocSearch-Button-Key {
+  box-sizing: border-box;
+  border: 0;
+  color: #fff;
+  height: 18px;
+  width: 20px;
+  font-size: 0.75rem;
+  margin-inline-end: 0.4em;
+}
+
+/*
+  Docusaurus 3.9+ clamps sidebar labels to two lines with an ellipsis.
+  Keep the previous behavior: long labels (e.g. cookbook recipes) wrap fully.
+*/
+.menu [class*="linkLabel_"] {
+  display: block;
+  overflow: visible;
+  line-clamp: none;
+  -webkit-line-clamp: unset;
 }
 
 body.no-scroll {
