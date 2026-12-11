@@ -310,7 +310,7 @@ There are many ways of getting EGLD on Devnet:
 
 - Through the Devnet wallet;
 - Using an external faucet;
-- From the [MultiversX Builders Discord Server faucet](https://discord.gg/multiversxbuilders);
+- From the [MultiversX Builders Discord Server faucet](https://discord.gg/zsyZCtJ73Y);
 - By asking a team member on [Telegram](https://t.me/MultiversXDevelopers).
 
 [comment]: # (mx-context-auto)

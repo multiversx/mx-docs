@@ -10,7 +10,7 @@ This page serves as the landing destination for builders seeking to construct on
 
 If anything is missing, or you want to get more support, please refer to Discord or Telegram developers chats:
 
-- [Discord: MultiversX Builders](https://discord.gg/multiversxbuilders)
+- [Discord: MultiversX Builders](https://discord.gg/zsyZCtJ73Y)
 - [Telegram: MultiversX Developers](https://t.me/MultiversXDevelopers)
 
 [comment]: # (mx-context-auto)
