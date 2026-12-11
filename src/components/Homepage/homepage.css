@@ -4,7 +4,7 @@ html:not(.docs-wrapper):not(.search-page-wrapper) {
 }
 
 html[data-theme="dark"]:not(.docs-wrapper):not(.search-page-wrapper) {
-  --ifm-background-color: theme(colors.neutral.925);
+  --ifm-background-color: var(--color-neutral-925);
 }
 
 html[data-has-hydrated="true"][data-theme="dark"]:not(.docs-wrapper):not(

@@ -28,7 +28,6 @@ const config = {
   projectName: "mx-docs", // Usually your repo name.
 
   onBrokenLinks: "log",
-  onBrokenMarkdownLinks: "log",
 
   // Even if you don't use internationalization, you can use this field to set
   // useful metadata like html lang. For example, if your site is Chinese, you
@@ -41,6 +40,9 @@ const config = {
   // mermaid support
   markdown: {
     mermaid: true,
+    hooks: {
+      onBrokenMarkdownLinks: "log",
+    },
   },
   themes: ["@docusaurus/theme-mermaid"],
 
@@ -537,8 +539,8 @@ const config = {
       return {
         name: "docusaurus-tailwindcss",
         configurePostCss(postcssOptions) {
-          postcssOptions.plugins.push(require("tailwindcss"));
-          postcssOptions.plugins.push(require("autoprefixer"));
+          // Run first so Tailwind resolves its own @import/@theme before other plugins.
+          postcssOptions.plugins.unshift(require("@tailwindcss/postcss"));
           return postcssOptions;
         },
       };
