@@ -1,6 +1,7 @@
 ---
 id: tx-impl-details
 title: Implementation details (TODO)
+description: "Transaction implementation (work in progress)."
 ---
 
 [comment]: # (mx-abstract)

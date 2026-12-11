@@ -1,6 +1,7 @@
 ---
 id: es-index-operations
 title: operations
+description: "Elasticsearch operations index: unified records for transactions and SC results (type, hashes, status, participants)."
 ---
 
 [comment]: # (mx-abstract)

@@ -1,7 +1,9 @@
 ---
 id: structure-json
 title: JSON Structure
+description: "Structure of Mandos .scen.json files: top‑level fields, step types and validation semantics with examples."
 ---
+
 [comment]: # (mx-abstract)
 
 Scenario JSON files are designed to be readable by humans too. This is why you will see 

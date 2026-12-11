@@ -1,6 +1,7 @@
 ---
 id: guard-accounts
 title: Guard accounts
+description: "Guarded (co‑signed) transactions: how guardians work, setup, and security considerations."
 ---
 
 [comment]: # (mx-abstract)

@@ -1,6 +1,7 @@
 ---
 id: tx-run
 title: Run transactions
+description: "Execute transactions across environments: sync/async calls, upgrade flows and same‑context execution."
 ---
 
 [comment]: # (mx-abstract)

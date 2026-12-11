@@ -1,6 +1,7 @@
 ---
 id: mandos-trace
 title: Mandos traces
+description: "Generate Mandos scenario traces from Rust integration tests to validate behavior across Go and Rust VMs."
 ---
 
 [comment]: # "mx-abstract"

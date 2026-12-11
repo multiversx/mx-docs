@@ -1,6 +1,7 @@
 ---
 id: indexer
 title: Elasticindexer service
+description: "Elastic Indexer service: indexing pipeline that ingests blockchain data into Elasticsearch indices."
 ---
 
 [comment]: # (mx-abstract)

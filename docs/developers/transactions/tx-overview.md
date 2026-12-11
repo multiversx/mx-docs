@@ -1,6 +1,7 @@
 ---
 id: tx-overview
 title: Transaction Overview
+description: "Transaction structure and lifecycle: fields, validation, execution and result handling."
 ---
 
 [comment]: # (mx-abstract)

@@ -1,3 +1,7 @@
+---
+description: "Concept for a Solana‑compatible Sovereign L2 and execution environment within MultiversX."
+---
+
 # Solana L2
 
 :::note

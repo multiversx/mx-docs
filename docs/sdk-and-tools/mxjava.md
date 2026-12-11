@@ -1,6 +1,7 @@
 ---
 id: mxjava
 title: Java SDK
+description: "Java SDK: helpers and utilities for interacting with MultiversX; repository and getting started."
 ---
 
 [comment]: # (mx-abstract)

@@ -1,6 +1,7 @@
 ---
 id: sc-build-reference
 title: Build Reference
+description: "How the smart‑contract build works: meta crate, ABI generation, wasm crate code, multicontract config and CLI commands."
 ---
 
 [comment]: # (mx-abstract)

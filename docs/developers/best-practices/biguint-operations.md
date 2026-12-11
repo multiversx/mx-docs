@@ -1,6 +1,7 @@
 ---
 id: biguint-operations
 title: BigUint Operations
+description: "Best practices for BigUint arithmetic: performance, safety, overflow handling and gas considerations."
 ---
 
 [comment]: # (mx-context-auto)

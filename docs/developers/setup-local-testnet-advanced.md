@@ -1,7 +1,9 @@
 ---
 id: setup-local-testnet-advanced
 title: Set up a Localnet (raw)
+description: "Manual localnet setup using protocol repositories and scripts: prerequisites, configuration and running nodes."
 ---
+
 [comment]: # (mx-abstract)
 
 How to set up a local MultiversX Testnet on a workstation.

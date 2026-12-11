@@ -1,6 +1,7 @@
 ---
 id: managed-decimal
 title: Managed Decimal
+description: "Working with managed decimal arithmetic: precision, rounding, scaling and gas‑efficient patterns."
 ---
 
 [comment]: # (mx-context-auto)

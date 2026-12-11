@@ -1,6 +1,7 @@
 ---
 id: multiversx-api
 title: MultiversX API
+description: "Public MultiversX API: cached wrapper over Gateway with Elasticsearch support, staking/delegation data, media handling and rate limits."
 ---
 
 [comment]: # (mx-abstract)
@@ -34,7 +35,33 @@ Checkout information about [pricing](https://blastapi.io/pricing) and API [limit
 
 More details on how to get your private endpoint can be found [here](https://docs.blastapi.io/blast-documentation/tutorials-and-guides/using-blast-to-get-a-blockchain-endpoint-1).
 
+**Kepler**
+
+High-performance infrastructure layer purpose-built for the MultiversX ecosystem.
+
+Affordable plans, high limits for API, Gateway, Elastic Search, Event Notifier, and many more!
+
+[https://kepler.projectx.mx](https://kepler.projectx.mx)
+
+**Tatum**
+
+Mainnet: [https://multiversx-mainnet.gateway.tatum.io](https://multiversx-mainnet.gateway.tatum.io).
+
+Testnet: [https://multiversx-testnet.gateway.tatum.io](https://multiversx-testnet.gateway.tatum.io).
+
+Devnet: [https://multiversx-devnet.gateway.tatum.io](https://multiversx-devnet.gateway.tatum.io).
+
+These URLs work without an API key at 5 requests per minute, for development and testing. An API key raises the limit, see [Tatum for MultiversX](https://tatum.io/chain/multiversx). The free endpoints for each network are also listed on [freerpc.com/multiversx](https://freerpc.com/multiversx).
+
 [comment]: # (mx-context-auto)
+
+**NOWNodes**
+
+NOWNodes provides API-key based access to MultiversX Gateway API for querying accounts, blocks, transactions, tokens, smart-contract state, and submitting transactions.
+
+Gateway API: [https://egld.nownodes.io](https://egld.nownodes.io).
+
+More details on how to get access can be found in the [NOWNodes MultiversX documentation](https://docs.nownodes.io/egld/).
 
 ## Dependencies
 
@@ -87,21 +114,34 @@ An API instance can be started with the following behavior:
 - cache warmer: used to proactively fetch data & pushes it to cache, to improve performance & scalability
 - elastic updater: used to attach various extra information to items in the elasticsearch, for not having to fetch associated data from other external systems when performing listing requests
 - events notifier: perform various decisions based on incoming logs & events
-
+- subscription: used to manage subscriptions, fetch and broadcast data to subscribers
 [comment]: # (mx-context-auto)
 
-## Rate limiting
+### Rate Limits
 
-Public MultiversX APIs have a rate limit mechanism that brings the following limitations:
+Public MultiversX APIs utilize a protective rate-limiting mechanism to ensure network stability. The following limitations apply:
 
-- api.multiversx.com (_mainnet_): 2 requests / IP / second
-- devnet-api.multiversx.com (_devnet_): 5 requests / IP / second
+#### HTTP Requests (REST API)
+* **api.multiversx.com (_Mainnet_):** Maximum of **2 requests / IP / second**.
+* **devnet-api.multiversx.com (_Devnet_):** Maximum of **5 requests / IP / second**.
+
+---
+
+#### WebSocket Subscriptions
+* **Subscription Limit:** A single client can create a maximum of **10 different subscription variants** (active parallel subscriptions).
 
 [comment]: # (mx-context-auto)
 
 ## Rest API documentation
 
 Rest API documentation of `api.multiversx.com` can be found on the [Swagger docs](https://api.multiversx.com).
+
+[comment]: # (mx-context-auto)
+
+## WebSocket Subscription Documentation
+
+Real-time blockchain streaming is supported through the MultiversX WebSocket Subscription API.  
+A dedicated guide is available here [WebSocket Subscription Guide](./ws-subscriptions.md)
 
 [comment]: # (mx-context-auto)
 

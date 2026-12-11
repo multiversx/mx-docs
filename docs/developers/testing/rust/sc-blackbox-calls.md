@@ -1,6 +1,7 @@
 ---
 id: sc-blackbox-calls
 title: Blackbox calls
+description: "Blackbox testing API: run transactions, queries, deploys and upgrades with ScenarioWorld and typed proxies."
 ---
 
 [comment]: # "mx-abstract"

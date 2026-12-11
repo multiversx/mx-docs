@@ -1,6 +1,7 @@
 ---
 id: devcontainers
 title: Devcontainers
+description: "Devcontainers for MultiversX development in VS Code: prebuilt environments with Rust, mxpy and tools."
 ---
 
 [comment]: # (mx-abstract)

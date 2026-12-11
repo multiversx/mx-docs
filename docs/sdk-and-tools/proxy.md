@@ -1,6 +1,7 @@
 ---
 id: proxy
 title: Proxy architecture
+description: "Gateway (Proxy) architecture: responsibilities, endpoints, deployment and interaction with nodes and API."
 ---
 
 Overview of the MultiversX Proxy
@@ -75,6 +76,10 @@ The Proxy holds its configuration within the `config` folder:
 - `external.toml` - this file holds configuration necessary to Proxy components that interact with external systems. An example of such an external system is **Elasticsearch** - currently, MultiversX Proxy requires an Elasticsearch instance to implement some of its functionality.
 - `apiConfig/credentials.toml` - this file holds the configuration needed for enabling secured endpoints - only accessible by using BasicAuth.
 - `apiConfig/v1_0.toml` - this file contains all the endpoints with their settings (open, secured and rate limit).
+
+:::note
+If the provided observers' addresses from `config.toml` are not physical addresses of each observer, but rather addresses of providers that manage multiple observers for each shard, with self handling of health checks, the Proxy must be started with `--no-status-check` flag.
+:::
 
 [comment]: # (mx-context-auto)
 

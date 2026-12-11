@@ -1,3 +1,7 @@
+---
+description: "How SpaceVM enables multi‑executor VMs and cross‑VM calls via VMExecutionHandler and BlockchainHook."
+---
+
 # Introduction
 
 The MultiversX protocol is designed so that integrating a new executor, a new processor, or even a completely new VM is straightforward. In essence, any new VM only needs to implement the `VMExecutionHandler` interface. Currently, there are two VMs running on MultiversX:

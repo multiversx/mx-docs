@@ -1,6 +1,7 @@
 ---
 id: tx-gas
 title: Gas
+description: "Gas handling in transactions across environments: defaults, explicit gas and examples for interactor/tests."
 ---
 
 [comment]: # (mx-abstract)
@@ -81,4 +82,3 @@ fn deploy_from_source(
         .sync_call()
 }
 ```
-

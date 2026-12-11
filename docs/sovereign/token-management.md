@@ -1,3 +1,7 @@
+---
+description: "Issuing, registering and bridging tokens between the mainchain and a Sovereign Chain using provided scripts."
+---
+
 # Sovereign Deposit Tokens Guide
 
 ## Main Chain -> Sovereign Chain

@@ -1,7 +1,9 @@
 ---
 id: generating-scenarios
 title: Generating scenarios
+description: "Ways to generate scenarios (blackbox/whitebox/interactors/manual) and reuse them across Go and Rust VMs."
 ---
+
 [comment]: # (mx-abstract)
 
 There are currently several ways to generate scenarios.

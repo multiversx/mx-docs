@@ -1,3 +1,7 @@
+---
+description: "Mainchain bridge contract for deposits and cross‑chain execution to Sovereign Chains (tokens and optional SC calls)."
+---
+
 # Mvx-ESDT-Safe
 ![To Sovereign](../../static/sovereign/to-sovereign.png)
 

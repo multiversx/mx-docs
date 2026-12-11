@@ -1,7 +1,9 @@
 ---
 id: running-scenarios
 title: Running scenarios
+description: "Run .scen.json scenarios via the run‑scenarios tool or generated Rust tests against Go and Rust VMs."
 ---
+
 [comment]: # (mx-abstract)
 
 Most of the MultiversX smart contract testing infrastructure is built with scenarios in mind, so there are lots of ways to execute them.

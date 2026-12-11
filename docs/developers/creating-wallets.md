@@ -1,7 +1,9 @@
 ---
 id: creating-wallets
 title: Creating Wallets
+description: "Create MultiversX wallets from CLI or code: generate mnemonics, derive keys and set up keystores or Ledger."
 ---
+
 [comment]: # (mx-abstract)
 
 How to create wallets using the CLI or programmatically

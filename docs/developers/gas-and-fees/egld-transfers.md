@@ -1,6 +1,7 @@
 ---
 id: egld-transfers
 title: EGLD transfers (move balance transactions)
+description: "Compute gas limits and fees for plain EGLD transfers, with concrete examples."
 ---
 
 [comment]: # (mx-context-auto)

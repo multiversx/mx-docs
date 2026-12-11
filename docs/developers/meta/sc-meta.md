@@ -1,6 +1,7 @@
 ---
 id: sc-meta
 title: Tooling Overview
+description: "multiversx‑sc‑meta tooling: generate ABIs, code and interactors; build automation for smart contracts."
 ---
 
 [comment]: # (mx-abstract)

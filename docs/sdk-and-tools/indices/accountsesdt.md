@@ -1,6 +1,7 @@
 ---
 id: es-index-accountsesdt
 title: accountsesdt
+description: "Elasticsearch accountsesdt index: per-address ESDT/NFT balances, identifier composition and token metadata."
 ---
 
 [comment]: # (mx-abstract)

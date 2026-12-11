@@ -1,6 +1,7 @@
 ---
 id: sc-test setup
 title: Test setup
+description: "Set up Rust contract tests: project layout, dependencies and initializing ScenarioWorld."
 ---
 
 [comment]: # "mx-abstract"

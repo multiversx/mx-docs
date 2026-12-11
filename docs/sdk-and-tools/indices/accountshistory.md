@@ -1,6 +1,7 @@
 ---
 id: es-index-accountshistory
 title: accountshistory
+description: "Elasticsearch accountshistory index: historical snapshots of account state (balance, nonce, shard, timestamp)."
 ---
 
 [comment]: # (mx-abstract)

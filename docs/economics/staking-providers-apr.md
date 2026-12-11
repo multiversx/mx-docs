@@ -1,6 +1,7 @@
 ---
 id: staking-providers-apr
 title: Staking Providers APR
+description: "How Staking Providers APR is computed: base vs top‑up rewards, fees, inflation and formulas."
 ---
 
 [comment]: # (mx-abstract)

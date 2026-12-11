@@ -76,7 +76,7 @@ const config = {
         },
         blog: false,
         theme: {
-          customCss: "./src/css/custom.css",
+          customCss: ["./src/css/custom.css", "./src/css/cookbook.css"],
         },
         gtag: {
           trackingID: "G-TW3LCJ0LS7",
@@ -142,7 +142,7 @@ const config = {
             "aria-label": "GitHub",
           },
           {
-            href: "https://discord.gg/multiversxbuilders",
+            href: "https://discord.gg/zsyZCtJ73Y",
             label: "Discord",
             position: "right",
             className: "header-discord-link",
@@ -423,10 +423,6 @@ const config = {
             to: "/sdk-and-tools/sdk-py",
           },
           {
-            from: "/sdk-and-tools/sdk-js/sdk-js-cookbook",
-            to: "/sdk-and-tools/sdk-js/sdk-js-cookbook",
-          },
-          {
             from: "/sdk-and-tools/sdk-py/configuring-mxpy",
             to: "/sdk-and-tools/mxpy/mxpy-cli",
           },
@@ -457,6 +453,18 @@ const config = {
           {
             from: "/developers/log-events/system-delegation-events",
             to: "/developers/event-logs/system-delegation-events",
+          },
+          {
+            from: "/developers/meta/rust-stable-vs-nightly",
+            to: "/developers/meta/rust-version",
+          },
+          {
+            from: "/developers/tutorials/crowdfunding-p1",
+            to: "/developers/tutorials/crowdfunding/crowdfunding-p1",
+          },
+          {
+            from: "/developers/tutorials/crowdfunding-p2",
+            to: "/developers/tutorials/crowdfunding/crowdfunding-p2",
           },
         ],
         createRedirects(existingPath) {

@@ -1,3 +1,7 @@
+---
+description: "SpaceVM’s modular, multi‑VM design enabling interoperability with Ethereum, Bitcoin and Solana ecosystems."
+---
+
 # Interoperability and Modular Design
 
 Sovereign Chains are designed to serve as an interoperability layer between different ecosystems. Ecosystem partners and builders have the opportunity to create a set of components that can be activated or deactivated based on the specific needs of a particular Sovereign Chain. But how will sovereign chains achieve that?

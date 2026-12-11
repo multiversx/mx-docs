@@ -1,7 +1,9 @@
 ---
 id: relayed-transactions
 title: Relayed Transactions
+description: "Relayed transactions v1–v3: relayer address/signature fields, gas computation, examples and SDK support."
 ---
+
 [comment]: # (mx-abstract)
 
 On this page, you will find comprehensive information on all aspects of relayed transactions.
@@ -88,6 +90,7 @@ Therefore, in order to build such a transaction, one has to follow the next step
 1. For a guarded relayed transaction, the guarded operation fee will also be consumed from the relayer.
 2. Relayer must be different from guardian, in case of guarded sender.
 3. Guarded relayers are not allowed.
+4. Relayer address must be in the same shard as the transaction sender.
 :::
 
 ### Example
@@ -116,5 +119,4 @@ Here's an example of a relayed v3 transaction. Its intent is to call the `add` m
 The SDKs have built-in support for relayed transactions. Please follow:
  - [mxpy support](/sdk-and-tools/mxpy/mxpy-cli/#relayed-transactions-v3)
  - [sdk-py support](/sdk-and-tools/sdk-py/#relayed-transactions)
- - [sdk-js v14 support](/sdk-and-tools/sdk-js/sdk-js-cookbook#relayed-transactions)
- - [sdk-js v13 support (legacy)](/sdk-and-tools/sdk-js/sdk-js-cookbook-v13#preparing-a-relayed-transaction)
+ - [sdk-js relayed transactions](/sdk-and-tools/sdk-js/cookbook/accounts/relayed-v3-transaction)

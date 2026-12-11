@@ -1,7 +1,9 @@
 ---
 id: reproducible-contract-builds
 title: Reproducible Builds
+description: "How to produce reproducible smart contract builds: pin toolchains with Docker, generate deterministic artifacts, and verify codehashes."
 ---
+
 [comment]: # (mx-abstract)
 
 This page will guide you through the process of supporting [reproducible contract builds](https://en.wikipedia.org/wiki/Reproducible_builds), by leveraging Docker and a set of [_frozen_ Docker images available on DockerHub](https://hub.docker.com/r/multiversx/sdk-rust-contract-builder/tags).

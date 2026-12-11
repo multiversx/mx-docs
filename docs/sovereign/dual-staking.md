@@ -1,3 +1,7 @@
+---
+description: "Concepts and options for dual staking within Sovereign Chains."
+---
+
 # Dual Staking
 
 

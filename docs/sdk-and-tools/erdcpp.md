@@ -1,6 +1,7 @@
 ---
 id: erdcpp
 title: C++ SDK
+description: "C++ SDK: helpers and utilities for interacting with MultiversX; repositories and docs."
 ---
 
 [comment]: # (mx-abstract)

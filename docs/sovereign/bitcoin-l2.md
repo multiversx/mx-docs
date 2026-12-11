@@ -1,3 +1,7 @@
+---
+description: "Concept and architecture for a Bitcoin‑compatible Sovereign L2 and VM integration."
+---
+
 # Bitcoin L2
 
 :::note

@@ -1,6 +1,7 @@
 ---
 id: web-wallet
 title: Web Wallet
+description: "Create or import accounts, send and receive EGLD and tokens, stake, and securely manage assets using the MultiversX Web Wallet."
 ---
 
 [comment]: # (mx-abstract)
@@ -118,7 +119,7 @@ The faucet is only available once in a given time period. Other alternatives for
 
 - request tokens on [Telegram - Validators chat](https://t.me/MultiversXValidators);
 - use a third-party faucet, such as [https://r3d4.fr/faucet](https://r3d4.fr/faucet);
-- request tokens on [Discord - NETWORKS](https://discord.gg/multiversxbuilders) category.
+- request tokens on [Discord - NETWORKS](https://discord.gg/zsyZCtJ73Y) category.
 
 [comment]: # (mx-context-auto)
 

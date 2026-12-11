@@ -1,6 +1,7 @@
 ---
 id: overview
 title: Integrators - Overview
+description: "Overview of integrator resources: EGLD/ESDT integration, observing squads, accounts, transactions, queries and WalletConnect methods."
 ---
 
 [comment]: # (mx-abstract)

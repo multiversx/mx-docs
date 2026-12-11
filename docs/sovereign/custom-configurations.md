@@ -1,3 +1,7 @@
+---
+description: "Configuration options to tailor a Sovereign network: chain ID, economics, ratings and system smart‑contract parameters."
+---
+
 # Custom Configurations
 
 ## Sovereign network customisations
