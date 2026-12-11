@@ -55,6 +55,14 @@ These URLs work without an API key at 5 requests per minute, for development and
 
 [comment]: # (mx-context-auto)
 
+**NOWNodes**
+
+NOWNodes provides API-key based access to MultiversX Gateway API for querying accounts, blocks, transactions, tokens, smart-contract state, and submitting transactions.
+
+Gateway API: [https://egld.nownodes.io](https://egld.nownodes.io).
+
+More details on how to get access can be found in the [NOWNodes MultiversX documentation](https://docs.nownodes.io/egld/).
+
 ## Dependencies
 
 [comment]: # (mx-context-auto)
