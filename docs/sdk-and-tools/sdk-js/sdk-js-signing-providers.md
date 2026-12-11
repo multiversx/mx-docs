@@ -10,15 +10,20 @@ This page will guide you through the process of integrating the **sdk-js signing
 
 :::important
 Note that for most purposes, **we recommend using [sdk-dapp](https://github.com/multiversx/mx-sdk-dapp)** instead of integrating the signing providers on your own.
-It's recommended to start from one of the examples found here: 
 
-- React (example: [React Template Dapp](https://github.com/multiversx/mx-template-dapp))
-- React JS (example: [React JS Template Dapp](https://github.com/multiversx/mx-template-dapp-reactjs))
-- Angular (example: [Angular Template Dapp](https://github.com/multiversx/mx-template-dapp-angular))
-- Vue (example: [Vue Template Dapp](https://github.com/multiversx/mx-template-dapp-vue))
-- Any other JavaScript framework (example: [Solid.js Dapp](https://github.com/multiversx/mx-solidjs-template-dapp))
-- React Native (example: [React Native Dapp](https://github.com/multiversx/mx-template-dapp-react-native))
-- Next.js (example: [Next.js Dapp](https://github.com/multiversx/mx-template-dapp-nextjs))
+## dApp Templates
+
+The same template dApp is implemented across several frameworks. If another stack suits your project better, start from one of these instead:
+
+| Template | Stack | Repository |
+| --- | --- | --- |
+| React (TypeScript) | React 18 · TypeScript · Vite | [mx-template-dapp](https://github.com/multiversx/mx-template-dapp) |
+| React (JavaScript) | React 19 · JSX · Vite | [mx-template-dapp-reactjs](https://github.com/multiversx/mx-template-dapp-reactjs) |
+| Next.js | Next.js 16 (App Router) · TypeScript | [mx-template-dapp-nextjs](https://github.com/multiversx/mx-template-dapp-nextjs) |
+| SolidJS | SolidJS · TypeScript · Vite | [mx-template-dapp-solidjs](https://github.com/multiversx/mx-template-dapp-solidjs) |
+| Vue | Vue 3 · TypeScript · Vite | [mx-template-dapp-vue](https://github.com/multiversx/mx-template-dapp-vue) |
+| Angular | Angular 20 · TypeScript | [mx-template-dapp-angular](https://github.com/multiversx/mx-template-dapp-angular) |
+| React Native | React Native | [mx-template-dapp-react-native](https://github.com/multiversx/mx-template-dapp-react-native) |
 
 :::
 
