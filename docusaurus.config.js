@@ -142,7 +142,7 @@ const config = {
             "aria-label": "GitHub",
           },
           {
-            href: "https://discord.gg/multiversxbuilders",
+            href: "https://discord.gg/zsyZCtJ73Y",
             label: "Discord",
             position: "right",
             className: "header-discord-link",
