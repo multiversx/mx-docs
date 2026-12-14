@@ -39,6 +39,12 @@ The public Gateway endpoints use a rate-limiting mechanism to ensure infrastruct
 
 [comment]: # (mx-context-auto)
 
+## **Benchmarks**
+
+Live latency benchmarks across public MultiversX REST API endpoints can be checked on [OpenChainBench](https://openchainbench.com/benchmarks/multiversx-rpc) — p50/p90/p99 measured every 60 seconds from US-East, EU-West and Singapore.
+
+[comment]: # (mx-context-auto)
+
 ## **HTTP Response format**
 
 Each request against the MultiversX API will resolve to a JSON response having the following structure:

@@ -7,7 +7,7 @@ The repository contains the [documentation](https://docs.multiversx.com) for the
 ## About
 
 The documentation is built over a custom [docusaurus](https://docusaurus.io/) solution and relies on Markdown files.
-This repository also has GitHub actions that will trigger the real-time updating of the official documentation website by merging into the `master` branch.
+This repository also has GitHub actions that will trigger the real-time updating of the official documentation website by merging into the `main` branch.
 
 ## How to use locally
 
@@ -16,7 +16,7 @@ In order to ensure that the newly added content is correctly aligned and every M
 ### Requirements
 
 - a `git` client installed
-- `nodejs` (v18.19.0 LTS) and `npm` installed
+- `nodejs` (v24 LTS, see `.nvmrc`) and `npm` installed
 - optional, but useful: an IDE (Visual Code for example)
 
 ### Steps
@@ -65,6 +65,6 @@ A web version of the Markdown examples is available [here](https://docs.multiver
 - open a `pull request` from your branch to `development` branch.
 - wait for MultiversX members to review your pull request.
 
-Once approved, the pull request will be merged into the `development` branch. From time to time (and depending on the emergency of the changes) we will merge the `development` branch into `master` branch.
+Once approved, the pull request will be merged into the `development` branch. From time to time (and depending on the emergency of the changes) we will merge the `development` branch into `main` branch.
 
 ## **Thank you!**

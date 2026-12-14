@@ -9,11 +9,10 @@ const scriptDirectory = path.dirname(fileURLToPath(import.meta.url));
 const projectDirectory = path.join(scriptDirectory, 'project');
 const blockedSeverities = new Set(['high', 'critical']);
 
-// sharp is an optional Next image-optimizer dependency, and no recipe imports
-// next/image. Revisit this exception when Next adopts sharp 0.35.
-const allowedAdvisories = new Map([
-  ['GHSA-F88M-G3JW-G9CJ', 'sharp'],
-]);
+// Advisory id -> package name for findings accepted with a documented reason.
+// Empty: Next 15.5.29 resolves patched sharp 0.35.x, which retired the former
+// sharp exception.
+const allowedAdvisories = new Map();
 
 function fail(message) {
   console.error(`Cookbook audit gate failed: ${message}`);
