@@ -27,36 +27,39 @@
     "generate:cookbook": "node scripts/generate-cookbook-manifest.js"
   },
   "dependencies": {
-    "@docusaurus/core": "3.8.1",
-    "@docusaurus/plugin-client-redirects": "3.8.1",
-    "@docusaurus/plugin-pwa": "3.8.1",
-    "@docusaurus/preset-classic": "3.8.1",
-    "@docusaurus/theme-mermaid": "3.8.1",
-    "@fortawesome/fontawesome-svg-core": "6.7.2",
-    "@fortawesome/free-brands-svg-icons": "6.7.2",
-    "@fortawesome/free-regular-svg-icons": "6.7.2",
-    "@fortawesome/free-solid-svg-icons": "6.7.2",
-    "@fortawesome/react-fontawesome": "0.2.3",
-    "@mdx-js/react": "3.1.0",
+    "@docusaurus/core": "3.10.2",
+    "@docusaurus/plugin-client-redirects": "3.10.2",
+    "@docusaurus/plugin-pwa": "3.10.2",
+    "@docusaurus/preset-classic": "3.10.2",
+    "@docusaurus/theme-mermaid": "3.10.2",
+    "@fortawesome/fontawesome-svg-core": "7.3.1",
+    "@fortawesome/free-brands-svg-icons": "7.3.1",
+    "@fortawesome/free-regular-svg-icons": "7.3.1",
+    "@fortawesome/free-solid-svg-icons": "7.3.1",
+    "@fortawesome/react-fontawesome": "3.5.0",
+    "@mdx-js/react": "3.1.1",
     "clsx": "2.1.1",
     "hast-util-is-element": "3.0.0",
     "prism-react-renderer": "2.4.1",
-    "react": "18.2.0",
-    "react-dom": "18.2.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "react-markdown": "10.1.0",
     "react-modal": "3.16.3",
     "rehype-katex": "7.0.1",
-    "remark-math": "6.0.0",
-    "yarn": "1.22.22"
+    "remark-math": "6.0.0"
   },
   "devDependencies": {
-    "@docusaurus/module-type-aliases": "3.8.1",
-    "@docusaurus/types": "3.8.1",
-    "autoprefixer": "10.4.21",
-    "dotenv": "16.4.5",
+    "@docusaurus/module-type-aliases": "3.10.2",
+    "@docusaurus/types": "3.10.2",
+    "@tailwindcss/postcss": "4.3.5",
     "gray-matter": "4.0.3",
-    "postcss": "8.4.39",
-    "tailwindcss": "3.4.4"
+    "postcss": "8.5.34",
+    "tailwindcss": "4.3.5"
+  },
+  "overrides": {
+    "serialize-javascript": "^7.1.5",
+    "tinypool": "^2.2.0",
+    "websocket-driver": "^0.8.3"
   },
   "browserslist": {
     "production": [
@@ -71,6 +74,6 @@
     ]
   },
   "engines": {
-    "node": ">=18.0"
+    "node": ">=24"
   }
 }

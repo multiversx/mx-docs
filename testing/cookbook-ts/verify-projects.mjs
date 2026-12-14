@@ -12,10 +12,13 @@ const REQUIRED_NODE_RANGE = '>=20.19.0';
 const scriptDirectory = path.dirname(fileURLToPath(import.meta.url));
 const extractedRoot = path.join(scriptDirectory, 'project', 'src', 'recipes');
 const cookbookRoot = path.resolve(scriptDirectory, '../../docs/sdk-and-tools/sdk-js/cookbook');
+// engine.io-client (via sdk-dapp's socket.io-client) pins `ws ~8.21.0`, which
+// has no patched release; scope the ws override to it so walletconnect keeps ws 7.
 const requiredSecurityOverrides = {
   postcss: '^8.5.18',
   'brace-expansion': '^5.0.9',
   nanoid: '^3.3.17',
+  'engine.io-client': { ws: '^8.23.2' },
 };
 
 function fail(message) {
@@ -24,6 +27,17 @@ function fail(message) {
 
 function isExactVersion(version) {
   return /^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?$/.test(version);
+}
+
+function canonicalJson(value) {
+  if (Array.isArray(value)) return `[${value.map(canonicalJson).join(',')}]`;
+  if (value && typeof value === 'object') {
+    return `{${Object.keys(value)
+      .sort()
+      .map((key) => `${JSON.stringify(key)}:${canonicalJson(value[key])}`)
+      .join(',')}}`;
+  }
+  return JSON.stringify(value);
 }
 
 function dependencySignature(manifest) {
@@ -156,15 +170,11 @@ for (const slug of fs.readdirSync(extractedRoot).sort()) {
   const overrides = manifest.overrides ?? {};
   if (
     needsSecurityOverrides &&
-    (
-      overrides.postcss !== requiredSecurityOverrides.postcss ||
-      overrides['brace-expansion'] !== requiredSecurityOverrides['brace-expansion'] ||
-      overrides.nanoid !== requiredSecurityOverrides.nanoid ||
-      Object.keys(overrides).length !== Object.keys(requiredSecurityOverrides).length
-    )
+    canonicalJson(overrides) !== canonicalJson(requiredSecurityOverrides)
   ) {
     fail(
-      `${slug}: overrides must pin patched postcss, brace-expansion, and nanoid transitives`,
+      `${slug}: overrides must be exactly ${JSON.stringify(requiredSecurityOverrides)} ` +
+        '(patched postcss, brace-expansion, nanoid and engine.io-client ws transitives)',
     );
   }
   recipes.push({ slug, sourceDirectory, manifest });
